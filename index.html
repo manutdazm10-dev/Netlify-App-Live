@@ -20,72 +20,67 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-  font-family: 'Inter', sans-serif;
-  background-color: var(--bg);
-  background-image: radial-gradient(rgba(24, 24, 27, 0.08) 1px, transparent 1px);
-  background-size: 24px 24px;
-  color: var(--text-primary);
-  line-height: 1.6;
-  padding: 2rem 1.25rem;
-  position: relative;
-  overflow-x: hidden;
-}
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(24, 24, 27, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
     .bg-orbs {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-}
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+    }
 
-.orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(80px);
-  opacity: 0.35;
-  animation: floatOrb 18s ease-in-out infinite alternate;
-}
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.35;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
 
-.orb-1 {
-  width: 420px;
-  height: 420px;
-  background: #2563EB;
-  top: -120px;
-  left: -100px;
-}
+    .orb-1 {
+      width: 420px;
+      height: 420px;
+      background: #2563EB;
+      top: -120px;
+      left: -100px;
+    }
 
-.orb-2 {
-  width: 360px;
-  height: 360px;
-  background: #60A5FA;
-  bottom: -100px;
-  right: -80px;
-  animation-duration: 22s;
-  animation-delay: -5s;
-}
+    .orb-2 {
+      width: 360px;
+      height: 360px;
+      background: #60A5FA;
+      bottom: -100px;
+      right: -80px;
+      animation-duration: 22s;
+      animation-delay: -5s;
+    }
 
-.orb-3 {
-  width: 280px;
-  height: 280px;
-  background: #93C5FD;
-  top: 40%;
-  left: 55%;
-  opacity: 0.25;
-  animation-duration: 26s;
-  animation-delay: -10s;
-}
+    .orb-3 {
+      width: 280px;
+      height: 280px;
+      background: #93C5FD;
+      top: 40%;
+      left: 55%;
+      opacity: 0.25;
+      animation-duration: 26s;
+      animation-delay: -10s;
+    }
 
-@keyframes floatOrb {
-  0%   { transform: translate(0, 0) scale(1); }
-  50%  { transform: translate(40px, -30px) scale(1.08); }
-  100% { transform: translate(-30px, 35px) scale(0.95); }
-}
-
-.card {
-  background: rgba(255, 255, 255, 0.78);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
+    @keyframes floatOrb {
+      0%   { transform: translate(0, 0) scale(1); }
+      50%  { transform: translate(40px, -30px) scale(1.08); }
+      100% { transform: translate(-30px, 35px) scale(0.95); }
+    }
 
     .container { max-width: 780px; margin: 0 auto; }
 
@@ -124,7 +119,9 @@
     section h2 { font-size: 1.35rem; margin-bottom: 1rem; }
 
     .card {
-      background: var(--surface);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 1.25rem;
@@ -132,6 +129,19 @@
     }
     .card h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
     .card p { font-size: 0.95rem; color: var(--text-secondary); }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 0.65rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .card-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .card-links a:hover { text-decoration: underline; }
     .tag {
       display: inline-block;
       font-size: 0.75rem;
@@ -161,9 +171,9 @@
     <header>
       <h1>Azm Ali</h1>
       <p class="subtitle">
-        BS Computer Science Student at University of Education, Lahore · Building Python based projects,Full-stack web apps, ML forecasting pipelines, and RAG-powered tools.
+        BS Computer Science Student at University of Education, Lahore · Building Python based projects, Full-stack web apps, ML forecasting pipelines, and RAG-powered tools.
       </p>
-     <nav class="links">
+      <nav class="links">
         <a href="https://github.com/manutdazm10-dev" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/azm-ali-manutd/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="./Azm_Ali_CV.pdf" target="_blank" rel="noopener">CV / Resume</a>
@@ -179,18 +189,26 @@
         <span class="tag">Laravel · SQL · Python · RAG</span>
       </div>
       <div class="card">
-        <h3>StudyGround — CS & ML Study Coach</h3>
-        <p>Source-grounded study coach agent designed to index course notes and keep study answers anchored to verified material.</p>
-        <span class="tag">Python · Indexing · AI Agents</span>
+        <h3>StudyGround v2 — CS & ML Study Coach</h3>
+        <p>Zero-dependency TF-IDF CLI and source-grounded study coach with a 0.18 abstention threshold; verified via <code>eval_v2.py</code> (5/5, 1.00) alongside standalone <code>tracker.py</code> and <code>scheduler.py</code> utilities.</p>
+        <div class="card-links">
+          <a href="https://github.com/manutdazm10-dev/study-ground" target="_blank" rel="noopener">Repository</a>
+          <a href="https://github.com/manutdazm10-dev/study-ground/blob/main/SUBMISSION_INDEX.md" target="_blank" rel="noopener">FL-10 Submission Index</a>
+          <a href="https://github.com/manutdazm10-dev/study-ground/blob/main/RETROSPECTIVE_WEEK1.md" target="_blank" rel="noopener">Week-1 Retrospective</a>
+        </div>
+        <span class="tag">Python · Verified v2 · CLI</span>
       </div>
     </section>
 
     <section id="capstone">
       <h2>Capstone & Future Posts</h2>
       <div class="card">
-        <h3>FlyRank ML/AI Internship Capstone (In Progress)</h3>
-        <p>Hybrid RAG retail and product assistant, plus weekly notebooks covering research framing, ML task framing, and signal audits.</p>
-        <span class="tag">Coming Soon</span>
+        <h3>FlyRank ML/AI Internship Capstone — Hybrid RAG Note</h3>
+        <p>Architecture and safety specification for a Hybrid RAG retail and product assistant. Officially scoped as documentation-only for FL-10 (not deployed; no external eval report attached).</p>
+        <div class="card-links">
+          <a href="https://github.com/manutdazm10-dev/study-ground/blob/main/capstone/CAPSTONE_HYBRID_RAG.md" target="_blank" rel="noopener">CAPSTONE_HYBRID_RAG.md</a>
+        </div>
+        <span class="tag">Scoped · Docs Only</span>
       </div>
       <div class="card">
         <h3>Writing & Engineering Notes</h3>
@@ -198,38 +216,39 @@
         <span class="tag">Notes</span>
       </div>
     </section>
-<section id="contact">
-   <h2>Get in Touch</h2>
-   <div class="card">
-     <form name="contact" method="POST" data-netlify="true" style="display: flex; flex-direction: column; gap: 0.75rem;">
-       <input type="hidden" name="form-name" value="contact" />
 
-       <div>
-         <label for="name" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Name</label>
-         <input id="name" type="text" name="name" required placeholder="Your name"
-           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
-       </div>
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <div class="card">
+        <form name="contact" method="POST" data-netlify="true" style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <input type="hidden" name="form-name" value="contact" />
 
-       <div>
-         <label for="email" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Email</label>
-         <input id="email" type="email" name="email" required placeholder="you@example.com"
-           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
-       </div>
+          <div>
+            <label for="name" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Name</label>
+            <input id="name" type="text" name="name" required placeholder="Your name"
+              style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
+          </div>
 
-       <div>
-         <label for="message" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Message</label>
-         <textarea id="message" name="message" rows="4" required placeholder="What would you like to build or discuss?"
-           style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem; resize:vertical;"></textarea>
-       </div>
+          <div>
+            <label for="email" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Email</label>
+            <input id="email" type="email" name="email" required placeholder="you@example.com"
+              style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem;" />
+          </div>
 
-       <button type="submit"
-         style="align-self:flex-start; background:var(--accent); color:#FFFFFF; border:none; padding:0.6rem 1.2rem; border-radius:6px; font-family:inherit; font-size:0.9rem; font-weight:600; cursor:pointer;">
-         Send Message
-       </button>
-     </form>
-   </div>
- </section>
-    
+          <div>
+            <label for="message" style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.25rem;">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="What would you like to build or discuss?"
+              style="width:100%; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; font-size:0.95rem; resize:vertical;"></textarea>
+          </div>
+
+          <button type="submit"
+            style="align-self:flex-start; background:var(--accent); color:#FFFFFF; border:none; padding:0.6rem 1.2rem; border-radius:6px; font-family:inherit; font-size:0.9rem; font-weight:600; cursor:pointer;">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
     <footer>
       <p>© 2026 Azm Ali · Lahore, Pakistan</p>
     </footer>
