@@ -235,12 +235,9 @@
       <div class="card">
   <h3>Machine Learning Capstone &mdash; Content Refresh Scoring</h3>
   <dl class="beats">
-    <dt>Problem</dt>
-    <dd>Content teams cannot review every page, so they need to know which ones to check for a refresh first.</dd>
-    <dt>What I did</dt>
-    <dd>Built a scoring model on search performance data using DuckDB and scikit-learn, validated with GroupKFold so that no client appears in both training and testing.</dd>
-    <dt>What came of it</dt>
-    <dd>0.931 ROC-AUC and 0.639 PR-AUC on 388,474 rows (17.8% positive). A simple impression-ratio rule reaches about 0.79 ROC-AUC once its direction is corrected. Results cover one time window and support human review, not proof of cause.</dd>
+    <p><strong>Problem:</strong> Content teams cannot review every page, so they need to know which ones to check for a refresh first.</dd>
+    <p><strong>What I did:</strong> Built a scoring model on search performance data using DuckDB and scikit-learn, validated with GroupKFold so that no client appears in both training and testing.</dd>
+    <p><strong>What came of it: </strong> 0.931 ROC-AUC and 0.639 PR-AUC on 388,474 rows (17.8% positive). A simple impression-ratio rule reaches about 0.79 ROC-AUC once its direction is corrected. Results cover one time window and support human review, not proof of cause.</dd>
   </dl>
   <div class="card-links">
     <a href="https://manutdazm10-dev.github.io/flyrank-ml-capstone/" target="_blank" rel="noopener">Research paper</a>
