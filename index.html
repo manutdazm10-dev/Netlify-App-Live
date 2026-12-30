@@ -232,7 +232,22 @@
           <span class="tag">Starter Prototype</span>
         </div>
       </div>
-
+<div class="card">
+        <h3>Case Study: FlyRank Hybrid RAG Retail/Product Assistant</h3>
+        <p><strong>Problem:</strong> Keyword-only lookup misses semantic phrasing, while heavy vector-only setups add startup bloat and blur exact technical/product terms.</p>
+        <p><strong>What I did:</strong> Built a local starter Hybrid RAG prototype combining BM25/FTS5 lexical matching, dense retrieval, RRF fusion, and a signal-strength abstention gate (paired with your local CLI grounding workflow in <code>study-ground</code>).</p>
+        <p><strong>What came of it:</strong> Verified the starter evaluation suite (<code>4/4</code> passing on <code>main</code>, commit <code>1439011</code>) as a scoped local prototype&mdash;not a live retail deployment&mdash;establishing a repeatable baseline for future retail Q&amp;A benchmarks.</p>
+        <div class="card-links">
+          <a href="https://github.com/manutdazm10-dev/study-ground/blob/main/capstone/CAPSTONE_HYBRID_RAG.md" target="_blank" rel="noopener">CAPSTONE_HYBRID_RAG.md</a>
+          <a href="https://github.com/manutdazm10-dev/study-ground/tree/main/capstone/hybrid_rag_prototype" target="_blank" rel="noopener">hybrid_rag_prototype/</a>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Hybrid RAG</span>
+          <span class="tag">RRF + Abstention</span>
+          <span class="tag">4/4 Eval</span>
+          <span class="tag">Prototype Scope</span>
+        </div>
+      </div>
       <div class="card">
         <h3>Continuing Education &amp; Research Notes</h3>
         <p>Completed Module 1 of Anthropic Academy&rsquo;s <em>AI Fluency: Framework &amp; Foundations</em>; outlined literature review notes on CRISPR-Cas9 mechanisms (Casgevy, BCL11A enhancer disruption, HDR) for Sickle Cell Disease; upcoming posts cover leakage checks, RAG guardrails, and deployment walkthroughs.</p>
